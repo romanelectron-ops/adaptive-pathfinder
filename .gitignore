@@ -1,0 +1,5 @@
+# --- Binaries: published only via Releases, never committed to the tree ---
+*.exe
+*.apk
+*.msi
+dist/
